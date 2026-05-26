@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Task Manager App</h1>
+
+  <!-- Task Form -->
+  <form id="taskForm">
+    <input type="text" id="taskName" placeholder="Task Name" required>
+    <input type="text" id="taskDesc" placeholder="Description" required>
+    <button type="submit">Add Task</button>
+  </form>
+
+  <!-- Filter -->
+  <input type="text" id="filterInput" placeholder="Filter tasks...">
+
+  <!-- Task List -->
+  <ul id="taskList"></ul>
+
+  <!-- Weather Section -->
+  <h2>Weather Feature</h2>
+  <input type="text" id="cityInput" placeholder="Enter city">
+  <button id="getWeather">Get Weather</button>
+  <div id="weatherResult"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

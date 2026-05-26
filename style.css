@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+form, #filterInput {
+  margin-bottom: 15px;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+  padding: 8px;
+  background: #f4f4f4;
+  border-radius: 5px;
+}
+
+button {
+  margin-left: 10px;
+}
