@@ -1,26 +1,164 @@
+/* ===== Global Styles ===== */
 body {
-  font-family: Arial, sans-serif;
-  margin: 20px;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+  min-height: 100vh;
 }
 
-form, #filterInput {
-  margin-bottom: 15px;
+h1, h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
 }
 
+/* ===== Card Layout ===== */
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #ffffffcc;
+  backdrop-filter: blur(6px);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ===== Form Styles ===== */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+form input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 200px;
+  transition: all 0.3s ease;
+}
+
+form input:focus {
+  border-color: #6c5ce7;
+  box-shadow: 0 0 8px rgba(108, 92, 231, 0.4);
+  outline: none;
+}
+
+form button {
+  padding: 12px 18px;
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.3s;
+}
+
+form button:hover {
+  background: #4834d4;
+  transform: scale(1.05);
+}
+
+/* ===== Filter Input ===== */
+#filterInput {
+  display: block;
+  margin: 0 auto 20px auto;
+  padding: 12px;
+  width: 60%;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+#filterInput:focus {
+  border-color: #00b894;
+  box-shadow: 0 0 8px rgba(0, 184, 148, 0.4);
+}
+
+/* ===== Task List ===== */
 #taskList {
   list-style: none;
   padding: 0;
+  max-width: 600px;
+  margin: 0 auto;
 }
 
 .task-item {
   display: flex;
   justify-content: space-between;
-  margin: 5px 0;
-  padding: 8px;
-  background: #f4f4f4;
-  border-radius: 5px;
+  align-items: center;
+  background: #fdfdfd;
+  margin-bottom: 12px;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
 }
 
-button {
-  margin-left: 10px;
+.task-item:hover {
+  transform: translateY(-2px);
 }
+
+.task-item span {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.task-item button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.task-item button:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
+
+/* ===== Weather Section ===== */
+#cityInput {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 200px;
+  transition: all 0.3s ease;
+}
+
+#cityInput:focus {
+  border-color: #0984e3;
+  box-shadow: 0 0 8px rgba(9, 132, 227, 0.4);
+}
+
+#getWeather {
+  padding: 12px 18px;
+  background: #00b894;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s, background 0.3s;
+}
+
+#getWeather:hover {
+  background: #019875;
+  transform: scale(1.05);
+}
+
+#weatherResult {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+  color: #2c3e50;
+}
+
