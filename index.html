@@ -7,21 +7,16 @@
 </head>
 <body>
   <h1>Task Manager App</h1>
-
-  <!-- Task Form -->
-  <form id="taskForm">
+   <form id="taskForm">
     <input type="text" id="taskName" placeholder="Task Name" required>
     <input type="text" id="taskDesc" placeholder="Description" required>
     <button type="submit">Add Task</button>
-  </form>
+   </form>
+    <input type="text" id="filterInput" placeholder="Filter tasks...">
 
-  <!-- Filter -->
-  <input type="text" id="filterInput" placeholder="Filter tasks...">
+    <ul id="taskList"></ul>
 
-  <!-- Task List -->
-  <ul id="taskList"></ul>
 
-  <!-- Weather Section -->
   <h2>Weather Feature</h2>
   <input type="text" id="cityInput" placeholder="Enter city">
   <button id="getWeather">Get Weather</button>

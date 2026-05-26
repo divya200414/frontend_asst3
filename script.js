@@ -67,8 +67,8 @@ document.getElementById("getWeather").addEventListener("click", async () => {
     if (!response.ok) throw new Error("City not found");
 
     const data = await response.json();
-    resultDiv.innerHTML = `🌍 ${data.name}: 🌡️ ${data.main.temp}°C`;
+    resultDiv.innerHTML = ` ${data.name}:  ${data.main.temp}°C`;
   } catch (error) {
-    resultDiv.innerHTML = "❌ Error fetching weather data";
+    resultDiv.innerHTML = " Error fetching weather data";
   }
 });
